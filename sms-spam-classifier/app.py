@@ -42,7 +42,7 @@ def transform_text(text):
 
 st.title("Email/SMS Spam Classifier")
 
-input_sms = st.text_input("Enter the Message: ")
+input_sms = st.text_area("Enter the Message: ")
 
 
 if st.button('Predict'):
